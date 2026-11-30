@@ -1,6 +1,6 @@
 {
-  "version": "1.0.58",
-  "profileSha256": "57a2e2337b0cb2066f42cb4986249ab3b40457e749ffcae4dc19236416b79836",
+  "version": "1.0.59",
+  "profileSha256": "af0e1368c2828c57d5e05b00d95f243c587b5e7a840989ae7a2254089780522c",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "55150a740ed49a66831fb574c5a7f3c5dcba7016adeb0eefbd65f6da3d5cead8",
-      "sha1": "092e57093931e5022cc4e4576b03fa5fcd3f937e",
-      "bytes": 9394,
+      "sha256": "71c7b9f32f9a467661cd89428c70df382e77377380974b5752c6c00baf8b4157",
+      "sha1": "dfad2edf50ad36a6436a2221b4d481e7fcf60626",
+      "bytes": 9410,
       "serverCopy": false
     },
     {
@@ -1614,9 +1614,9 @@
     },
     {
       "file": "defaultconfigs/ftbchunks/ftbchunks-world.snbt",
-      "sha256": "89634fd99dd1f70ea0f7e2bee98e377350106f3bdaf4fbcfa3f517abbd9539d2",
-      "sha1": "e0d0dfbcbe801112c03aaa69f3ac8b6b759ee580",
-      "bytes": 123,
+      "sha256": "3a8ca745ad714603ab4a912ca0ab91d28ef8c65f24eddc94e1805fb58a7344c5",
+      "sha1": "0e794f09e1d952b2289da960a4d54d57d6cd826d",
+      "bytes": 174,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "7d49e5d61947ec3ab12297e1cea274290192a32af9ec1dc5e1a0198cabccd098",
-      "sha1": "bbd86c06c7cbc0ebee582a10abda2f304e48dc3c",
+      "sha256": "499f618c2746061bb4e3bbd8d80fd9d54a51cfe54b09f60064d5a098db40754a",
+      "sha1": "d065675418ec1644914dce9a62bdbdbda5b57a3c",
       "bytes": 179,
       "serverCopy": false
     },
