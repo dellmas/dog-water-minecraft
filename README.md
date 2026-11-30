@@ -40,9 +40,9 @@ The profile uses Minecraft **1.20.1**, Forge **47.4.0**, and ATM9 **1.1.1**, wit
 
 
 
-## Current profile 1.0.59
+## Current profile 1.0.60
 
-Allows marked FTB Chunks to keep machines running while the team is offline; the force-load limit remains 25.
+Enables Aether, Undergarden, Blue Skies, Otherside, Voidscape portals and the mining teleport pad from Lost Cities.
 
 Tom's Simple Storage replaces Refined Storage and its ten add-ons.
 
