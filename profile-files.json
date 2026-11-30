@@ -1,6 +1,6 @@
 {
-  "version": "1.0.59",
-  "profileSha256": "af0e1368c2828c57d5e05b00d95f243c587b5e7a840989ae7a2254089780522c",
+  "version": "1.0.60",
+  "profileSha256": "36bbaaf8721bb226c2b264344318a477a78fc5836eff1b9a268091fa36da645e",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "71c7b9f32f9a467661cd89428c70df382e77377380974b5752c6c00baf8b4157",
-      "sha1": "dfad2edf50ad36a6436a2221b4d481e7fcf60626",
-      "bytes": 9410,
+      "sha256": "3cf08fa5331ac1924a73e849873de9d3d533ecacab0b360e10c336aa4a8ef0d6",
+      "sha1": "8ec67eb80379f9d6eb0b6adc17ee6e655d5772b5",
+      "bytes": 9416,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "499f618c2746061bb4e3bbd8d80fd9d54a51cfe54b09f60064d5a098db40754a",
-      "sha1": "d065675418ec1644914dce9a62bdbdbda5b57a3c",
+      "sha256": "c83be4a2489008cbd4003c2cb872ee6fcbac9ecb6cf47926d0c6621fe0524829",
+      "sha1": "3627c144cdfbd5860c72eeb2ff529415d33d117d",
       "bytes": 179,
       "serverCopy": false
     },
@@ -12694,10 +12694,10 @@
       "serverCopy": true
     },
     {
-      "file": "mods/dwd-city-nether-portals-1.0.0.jar",
-      "sha256": "482034afa7dda29d76fe940ebf472781035c57de42d020e0480b7a4495c679d4",
-      "sha1": "45682c171ee52911f292ea0714d7989dd414b885",
-      "bytes": 9097,
+      "file": "mods/dwd-city-nether-portals-1.1.0.jar",
+      "sha256": "4314fdd69ef620a3c90835efea8fb14f55f96a59d5313277aefedcdf83ff3caf",
+      "sha1": "d3b898149a240bb304fd7d874f85149b7e74b485",
+      "bytes": 24535,
       "serverCopy": true
     },
     {
