@@ -1,12 +1,12 @@
 {
-  "version": "1.0.59",
+  "version": "1.0.60",
   "minecraft": "1.20.1",
   "forge": "47.4.0",
   "basePack": "ATM9",
   "basePackVersion": "1.1.1",
   "assetName": "Dog-Water-Minecraft.zip",
-  "bytes": 49539141,
-  "sha256": "af0e1368c2828c57d5e05b00d95f243c587b5e7a840989ae7a2254089780522c",
+  "bytes": 49551435,
+  "sha256": "36bbaaf8721bb226c2b264344318a477a78fc5836eff1b9a268091fa36da645e",
   "curseForgeManifestFiles": 367,
   "mods": 369,
   "graveSyncStatus": "Rhino callback crash corrected; installed client file requires client restart; in-game verification pending",
@@ -283,5 +283,18 @@
     "forceLoadMode": "always",
     "forceLoadedChunkLimit": 25,
     "onlyMarkedChunks": true
+  },
+  "cityPortals": {
+    "patchVersion": "1.1.0",
+    "portalSources": [
+      "aether",
+      "undergarden",
+      "blue_skies:everbright",
+      "blue_skies:everdawn",
+      "deeperdarker",
+      "voidscape",
+      "allthemodium:mining"
+    ],
+    "nativeFramesAndDestinations": true
   }
 }
