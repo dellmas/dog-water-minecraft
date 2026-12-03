@@ -40,9 +40,9 @@ The profile uses Minecraft **1.20.1**, Forge **47.4.0**, and ATM9 **1.1.1**, wit
 
 
 
-## Current profile 1.0.60
+## Current profile 1.0.61
 
-Enables Aether, Undergarden, Blue Skies, Otherside, Voidscape portals and the mining teleport pad from Lost Cities.
+Adds Botany Pots for growing crops in pots, including Hopper Botany Pots for automatic harvesting.
 
 Tom's Simple Storage replaces Refined Storage and its ten add-ons.
 
