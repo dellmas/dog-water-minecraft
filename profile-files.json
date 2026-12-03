@@ -1,6 +1,6 @@
 {
-  "version": "1.0.60",
-  "profileSha256": "36bbaaf8721bb226c2b264344318a477a78fc5836eff1b9a268091fa36da645e",
+  "version": "1.0.61",
+  "profileSha256": "ab16323e9a9caa833e29604c7e8502e86a56f86fafb297f6c4e2df1609f5e7dd",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "3cf08fa5331ac1924a73e849873de9d3d533ecacab0b360e10c336aa4a8ef0d6",
-      "sha1": "8ec67eb80379f9d6eb0b6adc17ee6e655d5772b5",
-      "bytes": 9416,
+      "sha256": "ec614f503858ee020cc4236c91739055130407efffbba17ca863d13f778d822a",
+      "sha1": "bf60783a37dcc2b9f34d3dd360e448c2d4d42ffa",
+      "bytes": 9399,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "c83be4a2489008cbd4003c2cb872ee6fcbac9ecb6cf47926d0c6621fe0524829",
-      "sha1": "3627c144cdfbd5860c72eeb2ff529415d33d117d",
+      "sha256": "b3a927a72f7b2dc19d3179dda140a740f38a9c2a9e357ba55a78099c1d9949a1",
+      "sha1": "0561c50af3dc4e173f4cf26a8e3a612c4a79b881",
       "bytes": 179,
       "serverCopy": false
     },
@@ -11403,6 +11403,13 @@
       "sha256": "c31fed2c1a1c0d72d3ef996bb84521b7d6a8fbd3115c89c001f13a7ffd56f64b",
       "sha1": "c53d9eb5ce9e8ef0f2ea9b11e478d84ce958c3e5",
       "bytes": 343962,
+      "serverCopy": true
+    },
+    {
+      "file": "mods/BotanyPots-Forge-1.20.1-13.0.43.jar",
+      "sha256": "55c0a1457d4ca107d5b1b005310df32672dad59b2ce0c4ca150c525848eed474",
+      "sha1": "36d5c12071293df90a3599df6076b974e94b26d3",
+      "bytes": 1050211,
       "serverCopy": true
     },
     {
