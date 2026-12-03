@@ -1,14 +1,14 @@
 {
-  "version": "1.0.60",
+  "version": "1.0.61",
   "minecraft": "1.20.1",
   "forge": "47.4.0",
   "basePack": "ATM9",
   "basePackVersion": "1.1.1",
   "assetName": "Dog-Water-Minecraft.zip",
-  "bytes": 49551435,
-  "sha256": "36bbaaf8721bb226c2b264344318a477a78fc5836eff1b9a268091fa36da645e",
-  "curseForgeManifestFiles": 367,
-  "mods": 369,
+  "bytes": 49551450,
+  "sha256": "ab16323e9a9caa833e29604c7e8502e86a56f86fafb297f6c4e2df1609f5e7dd",
+  "curseForgeManifestFiles": 368,
+  "mods": 370,
   "graveSyncStatus": "Rhino callback crash corrected; installed client file requires client restart; in-game verification pending",
   "textures": "Standard Minecraft and mod textures; Optimum Realism and its overlay omitted from shared profile only",
   "backpackTransferUi": "Quark extra buttons disabled on Sophisticated screens; client restart and live display/click check pending",
@@ -296,5 +296,10 @@
       "allthemodium:mining"
     ],
     "nativeFramesAndDestinations": true
+  },
+  "botanyPots": {
+    "project": 353928,
+    "file": 7612402,
+    "jarSha256": "55c0a1457d4ca107d5b1b005310df32672dad59b2ce0c4ca150c525848eed474"
   }
 }
