@@ -1,6 +1,6 @@
 {
-  "version": "1.0.61",
-  "profileSha256": "ab16323e9a9caa833e29604c7e8502e86a56f86fafb297f6c4e2df1609f5e7dd",
+  "version": "1.0.62",
+  "profileSha256": "a76c9a4534c77d76fcdbb6363d8905c6ef3c3fabe6150f6d1139e1986af3e88b",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "ec614f503858ee020cc4236c91739055130407efffbba17ca863d13f778d822a",
-      "sha1": "bf60783a37dcc2b9f34d3dd360e448c2d4d42ffa",
-      "bytes": 9399,
+      "sha256": "d3eae5665cdabdd40c3660e55bff411e17b6d7a5ae2d06ce105122a5240a0ffb",
+      "sha1": "87644d4f3de4db048cc629d2233bf02cb5cd4099",
+      "bytes": 9388,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "b3a927a72f7b2dc19d3179dda140a740f38a9c2a9e357ba55a78099c1d9949a1",
-      "sha1": "0561c50af3dc4e173f4cf26a8e3a612c4a79b881",
+      "sha256": "9b67a9d6fe221a45970d7d34fe920f2eed7a5aae6573f0ede30f846e81d69f43",
+      "sha1": "a0424b967b6c92268dfd2d4047c758f2b6fada19",
       "bytes": 179,
       "serverCopy": false
     },
@@ -2527,6 +2527,13 @@
       "sha256": "0dbad9fcc3ad419c2296d2968cdecda85d2634d9b86d7f31293b2d0d4cb48286",
       "sha1": "fcbfff7ead763d34a64243cd06696bf7fd43e34c",
       "bytes": 350,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/ad_astra/planets/earth.json",
+      "sha256": "cf23401b5706558b85421583a5fc7e6065395e7f4f5a637c9e1d814d396096cc",
+      "sha1": "a4521e0afe2ee775297af015a9cea84b7273b4ba",
+      "bytes": 292,
       "serverCopy": false
     },
     {
