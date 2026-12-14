@@ -1,6 +1,6 @@
 {
-  "version": "1.0.62",
-  "profileSha256": "a76c9a4534c77d76fcdbb6363d8905c6ef3c3fabe6150f6d1139e1986af3e88b",
+  "version": "1.0.63",
+  "profileSha256": "a7c8cd7cb90184f2192b1619d8d4f787284aece197337cdd8128818829551af7",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "d3eae5665cdabdd40c3660e55bff411e17b6d7a5ae2d06ce105122a5240a0ffb",
-      "sha1": "87644d4f3de4db048cc629d2233bf02cb5cd4099",
-      "bytes": 9388,
+      "sha256": "fa4df083ccc5c8c9814367cbf312382398ad2bda9596e8250dba86fbefeb453d",
+      "sha1": "cdf11c557f530ffc16bd99c8234f1bb819d215a5",
+      "bytes": 9413,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "9b67a9d6fe221a45970d7d34fe920f2eed7a5aae6573f0ede30f846e81d69f43",
-      "sha1": "a0424b967b6c92268dfd2d4047c758f2b6fada19",
+      "sha256": "90021cf9ac9c88bf94bc32466e287c19d5b2706253dae016ab18e1a786e12a72",
+      "sha1": "d49383444895543cb705d216626dfd6040606198",
       "bytes": 179,
       "serverCopy": false
     },
@@ -3248,6 +3248,1007 @@
       "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
       "bytes": 2,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__candy_cane_sword.json",
+      "sha256": "38331fb9c3400c1d3c9a8ba54a988928895d7307d52734f5f53dec722f18f4ff",
+      "sha1": "652a462fe0c40cfea87ae127452ce661a3d9b439",
+      "bytes": 251,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__cloud_staff.json",
+      "sha256": "a135c1b0ba31c723a58330594b25ff1e4637b7769c5417373df64a36a8dad6fe",
+      "sha1": "6c48604ecf021d42df7f507f121e40810754c0e8",
+      "bytes": 276,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__flaming_sword.json",
+      "sha256": "e892382b3562ce1311f9f782e76abd5395a7cef92fe12ad0503da140e1199494",
+      "sha1": "816416f8a42a3c0d6849eacab3a61134f484437d",
+      "bytes": 278,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__hammer_of_kingbdogz.json",
+      "sha256": "7744286f92ec7431bf2ffe88409ca28a28b95d9bf065013ff0c3fac6660085db",
+      "sha1": "67db6c5889871b42e7e274e442058dc2b98337e0",
+      "bytes": 284,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__holy_sword.json",
+      "sha256": "7a90fb84031d98ab58d72b3cb7d35ae5f064f94537b0b54a4266fcf4dea01e7f",
+      "sha1": "f12569dde427b386e4edefcf6e17dc027f937bdb",
+      "bytes": 275,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__lightning_knife.json",
+      "sha256": "accaa83ba1bb08b96e56fa7edded4d68b91ea403674c9eadf3958e7644855ef1",
+      "sha1": "c71231facb6a9ee70a028e5a60d9c071a258f121",
+      "bytes": 280,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__lightning_sword.json",
+      "sha256": "c8b358f7e11038c88f3b3e6eb5dfc6372f192283f1b10132dfc073a2bb4f5d1d",
+      "sha1": "fc4402c689f9b9eaba89170382d70c1c076a307a",
+      "bytes": 280,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__neptune_boots.json",
+      "sha256": "d27f9eac6b5ad08600fe5f31f19d7b5ae1cad758806543417d0342ce0293586e",
+      "sha1": "8a60c20ea2e0724c76b31d8d0aa22a35955ed04d",
+      "bytes": 252,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__neptune_chestplate.json",
+      "sha256": "90bf22a2f487e4cd3c9ebb565689d3752936f45e36fca83815d512315b1803dd",
+      "sha1": "d1855a9feb97d627dc8c5a9691e6cb6fd37e386f",
+      "bytes": 270,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__neptune_gloves.json",
+      "sha256": "29d4a952ee4dcce8437e99ed00573719d54cd9bf2068b4ce3359b006f425c75f",
+      "sha1": "ba954688eec30545c54733b94777b5d7d7277597",
+      "bytes": 252,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__neptune_helmet.json",
+      "sha256": "8a80b96af2aab8f0b26f65a74a4d5c69a77a389ca76f4f45d898df5ba9cf2521",
+      "sha1": "a85a4f5f0cfcc663a990e7a3e2ad9e9f04385c82",
+      "bytes": 325,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__neptune_leggings.json",
+      "sha256": "d59d0154e961313dd90b5403df75568416a9b1e23cdeb8bcec63d98fa9a3889c",
+      "sha1": "abfb36e3d101025ddbe758546d6981481cb6fc6a",
+      "bytes": 339,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__obsidian_boots.json",
+      "sha256": "2395e4d0c8b1aff1067f351c243890d668e3b6934aed551b15a28e1cf409de33",
+      "sha1": "df8202182e476a7021c0cff800a9501f0a172ee2",
+      "bytes": 251,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__obsidian_chestplate.json",
+      "sha256": "e3c445d63d2ab199a2685bb9c10a2ec41d357a608be89a9c405766b73aa7ac8d",
+      "sha1": "0bd6839ee96ad548f844dd5f6b8002b44e1b2b45",
+      "bytes": 269,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__obsidian_gloves.json",
+      "sha256": "e2028c160d81aedd852cec0fa364d2f2010d518125a6c75cbef77be20d62d8cf",
+      "sha1": "1f21f15df13963859fbecc766b7bc762721f8ba0",
+      "bytes": 251,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__obsidian_helmet.json",
+      "sha256": "c0c902673da3d989a7c42418eed1fe2d72b888b54c40d902829cdfc2f4d4b766",
+      "sha1": "733e515e10b1566374ba1b83979fb2c317fe61d0",
+      "bytes": 252,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__obsidian_leggings.json",
+      "sha256": "765c79962fa354b8cc50c54d7297a314229d383484d29f1f86189cef9342d216",
+      "sha1": "157458faa1ed716a0a7dbfc4d6a12c22545ea76f",
+      "bytes": 255,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__phoenix_boots.json",
+      "sha256": "c76ad1b1469a090bd55b461d842097f74315e093ec7af9f4d5ad3f1a588db3a4",
+      "sha1": "1d44003ff7f6e1127f7e30945a9d559147d06263",
+      "bytes": 249,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__phoenix_bow.json",
+      "sha256": "33627b54589572599434d1299c53e965289cd7103b3525ff637dadc9b1c0f5fd",
+      "sha1": "da66d50e32f5a235c8dbd4ea84d0aa5e4fc2bcbe",
+      "bytes": 299,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__phoenix_chestplate.json",
+      "sha256": "edafa69e303966f03d403b1ab2bae68086f102ca7ea1d707d991fe223305c4d9",
+      "sha1": "c03d3c0903b72f87ffd18a7f9e5278b96518610b",
+      "bytes": 267,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__phoenix_gloves.json",
+      "sha256": "21130371ab991428d97438d71f51ba902db7e5a4c870a0ba5392df9bb85f1080",
+      "sha1": "7c8bc2d0a4502d26778ad91f91358fd1f00d2e8a",
+      "bytes": 249,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__phoenix_helmet.json",
+      "sha256": "c917b0948e30f6241192baad71d2640ddcc812ec28ba4dec43a443ffcc052ff8",
+      "sha1": "e88da93bc3965e8777ccb0f8056d18fbaf098245",
+      "bytes": 250,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__phoenix_leggings.json",
+      "sha256": "e5087f878da4aa1df5cd89453a08363a8a67f4924b9c7de76c432e86f0e09151",
+      "sha1": "afa63e655fe82b7a89adf12d0ab46d8d26efcf34",
+      "bytes": 253,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__pig_slayer.json",
+      "sha256": "422788df600d52a03f0dc97b36def62f6246f9c0c6c7a6e58c1e21b721c13f6b",
+      "sha1": "0a3da54bfc6816574a6dae7853f3ee740612b6e6",
+      "bytes": 275,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__sentry_boots.json",
+      "sha256": "d46bf3a9370213dd2c64ceaaaaca63d964dba340127857fbd5c775bff999cda0",
+      "sha1": "622af1e014cc2b4c1abfd3c94a2cb17f8ef5932c",
+      "bytes": 251,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__shield_of_repulsion.json",
+      "sha256": "f9de4af684d1a1ac29f48c1ad71a1a1d36f640b81d6993dd7a18d461bd083bcb",
+      "sha1": "6803fe05a95adf066336e78552e07aae011634c8",
+      "bytes": 342,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__valkyrie_axe.json",
+      "sha256": "6161e0d6e2fffa4f4735fe268ceb07c016ee6e9936700a6e17794c6f43080a6c",
+      "sha1": "1c570625b5db8d17fe6d2270b8c1846aaf25f1a2",
+      "bytes": 323,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__valkyrie_boots.json",
+      "sha256": "3c6499be70636194b5ea3bf114616caef82b3861f4cf47734f0b60b47e220f7e",
+      "sha1": "7bb8585a9e365001e15be88ad0a691eedebc983d",
+      "bytes": 253,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__valkyrie_chestplate.json",
+      "sha256": "c6eec77cdb3d6aec99db9748bc35638e7e61031c5ce3544e0ff1fab17d6b850e",
+      "sha1": "8ad85d71dd80fcb84e0854b0c1f50e5831f3ea61",
+      "bytes": 271,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__valkyrie_gloves.json",
+      "sha256": "e58b4024af48d9cd91e306cfd31a8bed2dfbe34a8b0e1534221500a55715c72f",
+      "sha1": "184a4f64f4a74d30d4fdc823ca3cabb22db9908b",
+      "bytes": 253,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__valkyrie_helmet.json",
+      "sha256": "17375f017252502ee47afebb54b54bf5816f56cff1c484498ae26bc234774ec2",
+      "sha1": "d810ab40b9d2eb21f05653b451c27eb59eaf3678",
+      "bytes": 326,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__valkyrie_lance.json",
+      "sha256": "92e65b88ce932b5567519d32d140b6083d0c85eff61de49f6c1a8c798c84bab1",
+      "sha1": "75e207283f1e213f6d027be41cf04b4951ac5756",
+      "bytes": 279,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__valkyrie_leggings.json",
+      "sha256": "df5db0cd7420b9c07bca17c1191a33131ed07eb9e616bca770c161ab75d2aff3",
+      "sha1": "747d4d9db025447171c211f381baac82640d9751",
+      "bytes": 340,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/aether__vampire_blade.json",
+      "sha256": "ce16f3679d42cf469ba09bd27f2f52486688a1bccf3cf28cae30ea1c700614b7",
+      "sha1": "a6902ce4889d50b35a709ac88a59bcd1d4eeba0c",
+      "bytes": 278,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/artifacts__digging_claws.json",
+      "sha256": "ea66abc556a26baf16f6683e4bf3c905dbe3d8aeb03c70c07c5f2ee4f69c0fcf",
+      "sha1": "7b9784287666a48027571f2753455a06130d24db",
+      "bytes": 281,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/artifacts__feral_claws.json",
+      "sha256": "429187d0743a43b919a5055e75102618588f0045019ff25529594c275138e40f",
+      "sha1": "0721ccca3ce1d682819460cf282507a8cbc41ff9",
+      "bytes": 279,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/artifacts__fire_gauntlet.json",
+      "sha256": "96c9cda5d1f2fe1e4723066f184d2475e784d4090b5b21b347eb0ca17cca831f",
+      "sha1": "f6e511d1596ada01ffd3f2c610d6213ce5da3b04",
+      "bytes": 281,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/blue_skies__infused_arc_sword.json",
+      "sha256": "bc17844a7f0801bd76702f5fc194f3815cd958926e1a1d3925e3ecf419d79ce6",
+      "sha1": "c33e4a82b3714e6b8a7bbd568fbe6c7470a5df70",
+      "bytes": 286,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/blue_skies__shadow_boots.json",
+      "sha256": "598ff153da683d046f932fa4611b4ee0c0c78cbbcdb9246f7a2d8f52328a5b40",
+      "sha1": "1156394a381eee0642a701601bd613608e01018e",
+      "bytes": 254,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/blue_skies__shadow_chestplate.json",
+      "sha256": "6a070b293939fc50601dc401edc50fd34185c6d87ea7bd23797168791190b876",
+      "sha1": "0c48e4962027910830fd212e14c38ae9f37c6250",
+      "bytes": 272,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/blue_skies__shadow_helmet.json",
+      "sha256": "88053bb7115f094ba0e985af11bbc881036cc7843d1a12195169031c76d57667",
+      "sha1": "f112c2919a3f5a0f8f1f339d434def22f057e6bd",
+      "bytes": 255,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/blue_skies__shadow_leggings.json",
+      "sha256": "24b1f23c959ce1833f1e8c5523563ee1766e12214e2712221ea363e5641fa2ec",
+      "sha1": "bd80de01ef5d7b7a1f24507e3cb947ae51932ee1",
+      "bytes": 258,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/blue_skies__soulbound_spear.json",
+      "sha256": "c45bad1e4eac2cd81fe45473c96d227e2d358be18d835de7064efd6295d2b441",
+      "sha1": "29bb562459b2839ee3389853a13c14539a9f254b",
+      "bytes": 284,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/blue_skies__spike_shield.json",
+      "sha256": "e84a9c1834c03288e8b143f94117f331ca58af09be6a822d6823226ad7d25820",
+      "sha1": "3323a6dc131f65cee9c550d148c4228c882f619d",
+      "bytes": 339,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__black_bunny_ears.json",
+      "sha256": "df7cc846a0b25fcebb132930c6d39c3205ff266610b44cfedeb6e945703070da",
+      "sha1": "841710c1b3f29e3772809fa49e9a231d19e8549d",
+      "bytes": 261,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__black_bunny_tail.json",
+      "sha256": "c06e4fcd09d517ee79cbd2c04dff93b3c9178a40e48f5bcd1ac4280109669586",
+      "sha1": "f14c4d8249582e0b5c3f35b8f0df9e81f5796eae",
+      "bytes": 261,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__brown_bunny_ears.json",
+      "sha256": "6252662cc81541a5f910378a51e4b7c438eacb728024bb96b8961b4c02e7b53e",
+      "sha1": "82707c0c2ceeecebc0fc6a2229d1557e5a9d5dbf",
+      "bytes": 261,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__brown_bunny_tail.json",
+      "sha256": "e5c59ba28c48b878bedf2f49612e1f463ec6827c879d6430ec695f013ee3af64",
+      "sha1": "e54003019c4ef09c51d65a3ac0fdd63884bf6f69",
+      "bytes": 261,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__gold_bunny_ears.json",
+      "sha256": "cf37f2f7e462e39d915c9970963741483deaff87dd66641d60b45b5f23749111",
+      "sha1": "82113269584574bd6c038b134c878361ea703050",
+      "bytes": 260,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__gold_bunny_tail.json",
+      "sha256": "ba7f74db62580b8c21458a530acc9b58efd8c5cc5a5f8d57b00e78cab01a5a6a",
+      "sha1": "500d41e3c2d99f49ef76e738ac814f56a4c8d2bc",
+      "bytes": 260,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__salt_bunny_ears.json",
+      "sha256": "caaf2b3f9fb3417cfb02867da140df8acca0111e175c7bb8adda244e1146b9f3",
+      "sha1": "4a1983cb2ae55c66b76330d7a56a1b4216072c47",
+      "bytes": 260,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__salt_bunny_tail.json",
+      "sha256": "507575bf390fd5bc44802e1918ac46d404029b7f104d35d0eb332b989208fce6",
+      "sha1": "de428401b12139aadc68fc79ce0b0250134032a0",
+      "bytes": 260,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__splotched_bunny_ears.json",
+      "sha256": "331ef354b16af84261b897387e9fde717de4244c920ac47a48ce8b0a8dc86444",
+      "sha1": "7fd3d30bbf70c1f20ca652b6d2cea772ca77ad18",
+      "bytes": 265,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__splotched_bunny_tail.json",
+      "sha256": "613d7a02d2c741addf6210ebec8d52373f178752e9226296e89a1b0169feca93",
+      "sha1": "f43db484256400447327f1799890a4a6d1c69502",
+      "bytes": 265,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__white_bunny_ears.json",
+      "sha256": "ee1e80db0ad0d39d6a7819029333a413f9c97b9f687247a841176768f6770739",
+      "sha1": "3c6d04e51f8e1588d2c2f5b6395a4bb419c8f670",
+      "bytes": 261,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/butchercraft__white_bunny_tail.json",
+      "sha256": "1fdb58a7c9ecc86c0204ceca4dfec2b64daa63ae70c0660560ef3144425a0e3a",
+      "sha1": "c2fe46e31378e8789c15fdfadf3f06a19dfb0b52",
+      "bytes": 261,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/cataclysm__athame.json",
+      "sha256": "dd5e4c63aac2bfdb53d42df8657b15b5f3d55e01412a112750b9d91bf60ff340",
+      "sha1": "1ce54c7e24426f0f262e0688c476a71a9ece1f77",
+      "bytes": 248,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/cataclysm__khopesh.json",
+      "sha256": "cd03b8d26d33ea4e3ad585bbbb581ffef7acc7a9fad077fbf675bc2446508a9b",
+      "sha1": "9d773a315d396c93ff22eb161da116561054e64f",
+      "bytes": 284,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/cataclysm__zweiender.json",
+      "sha256": "4402db27074b341ceb224c4d98f7c4764371d74e23fc1f5322b5de9f561990ee",
+      "sha1": "155e12e6ff086dbe22a8c1a4b7b46219923aff46",
+      "bytes": 254,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__coeur_de_tempete_axe.json",
+      "sha256": "ebf4a253849f765e4de48c8d71a947605c76bc861b9b7c86398fa73af0626828",
+      "sha1": "ccf316046cc3a337e4bb46d37e52f06ac5632b2e",
+      "bytes": 297,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__coeur_de_tempete_scythe.json",
+      "sha256": "9d10957cb31f0a82d8fd806fc3fe94f4a124ee13c59aa42d897433bc88dc5247",
+      "sha1": "b751d153ba18b89cfebfa7a845c401a6177ce3de",
+      "bytes": 300,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__coeur_de_tempete_sword.json",
+      "sha256": "02b8bc44e7103f05b0b7fabff91f50a261121ba11cc1f9ac2ab534c7e61226ff",
+      "sha1": "b93103d5a6ef8a6d5e4b19be62b92ff606695606",
+      "bytes": 299,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__quartz_infused_pyrite_a_xe.json",
+      "sha256": "30726cbe092c070317f441ed2692f691c3f6e300eb417f1875eceaf5a50d681e",
+      "sha1": "fd5bdb285782a24229d42d1bb37b607ee89ebb25",
+      "bytes": 299,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__quartz_infused_pyrite_armor_boots.json",
+      "sha256": "0341fc5e9ac7793004bab8b765dc09bc9195720b68baccc07c00f0db613decfa",
+      "sha1": "11f61faa835d88a04d0b92bb3c2968e5b1a12f07",
+      "bytes": 307,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__quartz_infused_pyrite_armor_chestplate.json",
+      "sha256": "e228398b71274018c221c00cd66f733f26e5774074807ee74d1f769788e3dab8",
+      "sha1": "c888655b9e78b3915c50fbeefd1e85f0c1765675",
+      "bytes": 325,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__quartz_infused_pyrite_armor_helmet.json",
+      "sha256": "df09d00836a9c95c1656cbc3095f25a448a25403f43d1f36dc22a5a65e064a14",
+      "sha1": "a80b43700500ee3d7fc94bd19f448d8bdb806c5a",
+      "bytes": 308,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__quartz_infused_pyrite_armor_leggings.json",
+      "sha256": "89ff95b57f9b4899906d5fcc4696ed6812029a5024fe60329670505b8d6439e6",
+      "sha1": "5d59122a912c8e64d239c6c7f727c6e4087f14f7",
+      "bytes": 311,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__quartz_infused_pyrite_shield.json",
+      "sha256": "d7d64c2514a1a83531667993bd87e364994d4023569d2449502c4086e108703e",
+      "sha1": "43c617eefa1f06983d9608fc3c2f475011980a05",
+      "bytes": 372,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__quartz_infused_pyrite_sword.json",
+      "sha256": "733c39b065ac4f36e20ba41c28bc953d7032854be4b198ffc9d6579f44c54e9e",
+      "sha1": "47a5922a11b900b0fc93addc803a24672b22b9e1",
+      "bytes": 300,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__void_angel_axe.json",
+      "sha256": "ee30d1ab8f2cb5ed77d71a8d0cc8c2fdff5518424f82ca436f53dbfd4819197c",
+      "sha1": "69a7df1d7f554bb9b98f97c19637f3d75d8824f8",
+      "bytes": 292,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__void_angel_scythe.json",
+      "sha256": "4963b3cdc7d3e03ccb153675afcfa0f29ae8272e8843fbe77ca4c17b827385c2",
+      "sha1": "aa6c99231f241a36fe37c8492df2872eed09e6df",
+      "bytes": 295,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/crystalcraft_unlimited_java__void_angel_sword.json",
+      "sha256": "792abfdc1857c633a796d6d08959cc90a099e35f489ed11e98160c282f431ee7",
+      "sha1": "c21098d9c1382ce3a903597386af894331365b58",
+      "bytes": 294,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/delightful__phoenix_knife.json",
+      "sha256": "b22f997adffeb5a028e52d267e5a2e49fb87d7c99027801e7c73af97435262a5",
+      "sha1": "9805e607ff1dcc91bd1a071edcc2fd3634adf720",
+      "bytes": 282,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/endermanoverhaul__badlands_hood.json",
+      "sha256": "55d44dcb14704de5ae89a868950d38ac822eb74511f97fc72a1c9e0d49bbfccf",
+      "sha1": "0f4a304052d8be0aa5e878bafc8cc9e440fb4724",
+      "bytes": 272,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/endermanoverhaul__savanna_hood.json",
+      "sha256": "3993404e1652a94b3a6ebd3dfa53e772cbcb265bdf5f000b944e671aacf45439",
+      "sha1": "2eb3567a0d7236390d6238eac7a60f94264f195e",
+      "bytes": 271,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/endermanoverhaul__snowy_hood.json",
+      "sha256": "1d3f363b166f2b7a30074ee615503f9c08530399b6826d2ed94640ec10e9f973",
+      "sha1": "1ccd0e2b939e08da9e9f9d27de473c6265027b3e",
+      "bytes": 269,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/everythingcopper__copper_horse_armor.json",
+      "sha256": "e68f4f98a15ae9600c8767e208528441f0b5ad62506788511411907fbb0924d3",
+      "sha1": "20d27dc053de92ba632de9828f44f5c2391dd066",
+      "bytes": 270,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/forbidden_arcanus__obsidian_skull_shield.json",
+      "sha256": "7dc3357d7c3aa4d6a11201a3f2933a4cdb671c5b0b2c579c0a706d8b0760c765",
+      "sha1": "353fb62c64f143d1b43ff23e0595c0084a2f0f99",
+      "bytes": 355,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/forbidden_arcanus__reinforced_deorum_axe.json",
+      "sha256": "fbce3676c14f55dbf94ca87ae058c623178cbd6b4a62c15bf7fd34da9cc557ac",
+      "sha1": "b7e9694ffb4df14efb252abe4f66edb304810718",
+      "bytes": 363,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/forbidden_arcanus__reinforced_deorum_sword.json",
+      "sha256": "36cd9a00fe1651d508d005c16f28526f8202a06c240de3fc81f8bd4a3763f4c0",
+      "sha1": "f73f928c2e347048a9cfd19937df782d90b3c675",
+      "bytes": 309,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__autoloader_crossbow.json",
+      "sha256": "2f9cd6d3d73bd7c634ebe4a6acaacced2369a368b232dfa9a5f68fc6b9c6e96a",
+      "sha1": "540e6f6494cc81eb888742f1dbcc8b15bf62da2e",
+      "bytes": 317,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__blood_staff.json",
+      "sha256": "7d9d9175671baaec17833acc192bce13a3d6741bfa24cdf104c471a619b8cd5a",
+      "sha1": "8d5b5ef60636287303a8cd91ac14b5f4ae01c810",
+      "bytes": 286,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__gold_crown.json",
+      "sha256": "766c656eab448e48271ceead124df2bc5b433626ee4b5fab367096e249fe2d87",
+      "sha1": "bab52a9425a73399d3905a13e2d1b54685a70f3f",
+      "bytes": 331,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__keeper_flamberge.json",
+      "sha256": "8df4ed70502853c1d0243f5120e92c83df4e1dd63d0e40b4dd70269c52595a69",
+      "sha1": "c42c24b0de1cdb6687b716b9ed5d6348da024436",
+      "bytes": 269,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__lightning_rod.json",
+      "sha256": "6238756441948be6249e956071b0d60920173ec9abb8ccd68710108b3a132832",
+      "sha1": "76d1f985fbc5da6bd43bc3a48fbe685bbca9ceea",
+      "bytes": 288,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__magehunter.json",
+      "sha256": "a33cf719ca13fa93e9ce79fcddc0519a7002a934beb5f0b7fd292145842a1dd8",
+      "sha1": "d115588ea711ab0a3c18e862315059e526732183",
+      "bytes": 267,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__misery.json",
+      "sha256": "7708b7c5c24c39bca2517464361cb43558b5de95a2bb6da355d54926721059fa",
+      "sha1": "50cd4af4bbe096c98a1fe7b982b9e3e4915caa58",
+      "bytes": 263,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/irons_spellbooks__tarnished_helmet.json",
+      "sha256": "efb5c4745030be16e90695e71c32750e212978d53baa912aa70fe4c1b7079186",
+      "sha1": "86b1aaf1621972b9f312ca862b433bd6ee78e401",
+      "bytes": 337,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/lost_aether_content__agility_boots.json",
+      "sha256": "a3c4f685555b786838ff6eeb338fbdc16861b609f617bde8c770d92f49da8352",
+      "sha1": "ce52881a7defb18d4b0bc8a526b6d5db3d8ef09d",
+      "bytes": 262,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/lost_aether_content__phoenix_axe.json",
+      "sha256": "249ae8a787bc5744fd6d1eba5579233e12b52e59d560ca4b9e1cdb045e9cd060",
+      "sha1": "f7adeb79c14cbd6955fea3f88e3c236975e8decc",
+      "bytes": 335,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/lost_aether_content__phoenix_sword.json",
+      "sha256": "ac11657fd8251128ec7d18231f61c5011d56f113ac4a091eb8e0419c806ab13d",
+      "sha1": "c799de3a7488421a2063ad4f5182144ccfbfe378",
+      "bytes": 291,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/lost_aether_content__power_gloves.json",
+      "sha256": "65b668ae44df597be6d0fa2b9af3cf1a0f94576d7508b4a881ab2956042b2890",
+      "sha1": "7a0ec3c3c57530839e4603b032b04e7c7f8ab877",
+      "bytes": 260,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/lost_aether_content__shield_of_emile.json",
+      "sha256": "141399769a0f0f59b9077f02d76c4739bdd44bbe73a73f2a03615ac0fde25692",
+      "sha1": "6941d40793b2485596ccd031ac7d221486ef2e0f",
+      "bytes": 351,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__bride_body_leather.json",
+      "sha256": "fe265713071da2eeb91f7c7a4d75980eb3ce94b4b6529f29f1d8aaa4255846c3",
+      "sha1": "8e591a6204c160cb14af615085ff04b80180b0ab",
+      "bytes": 279,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__bride_boots_leather.json",
+      "sha256": "4c1fe9ba40d12b76a17c282763ccd046010ee406931ace87ea2fcf192a92d7a1",
+      "sha1": "77ce4c63468278219e3c1d6361ced527543ac514",
+      "bytes": 267,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__bride_breeches_leather.json",
+      "sha256": "863411b491f556c075603ad5ee37aa15acf47080eea7bd76075808695126efd0",
+      "sha1": "9b45027c945aedc9d5c0736ff5ef3b6d056703b3",
+      "bytes": 271,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__bride_mask_leather.json",
+      "sha256": "d285690e48798131a3a4914387c3e361aad3d39598a1c8b2e3509fe9d8f21d8d",
+      "sha1": "7ccd8d14f3e481144255f5993befc862ed207717",
+      "bytes": 266,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__frankenstein_body_leather.json",
+      "sha256": "c6918fea6be14e1305d6b5bf28657c25caa7661216a24c60b2147ddbc5e91fbf",
+      "sha1": "a77fd842788889f0e32fe459c5cb0a2fa02ac107",
+      "bytes": 286,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__frankenstein_feet_leather.json",
+      "sha256": "0d8cf87ef995c99ff2fb7c8b47dbd2d6da7195bf4c1a08f5eb41ff18a87f5f9b",
+      "sha1": "e29bcd4e2c65e119909c452ee72dd5918445b372",
+      "bytes": 273,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__frankenstein_leggings_leather.json",
+      "sha256": "a0824e180ee2dce6eed0dd78b423f66c5a907480f0314ddc4dbaa52e10680e33",
+      "sha1": "b5b393bc9b574b84c7895ff1665ec0b13f2aaf0c",
+      "bytes": 278,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__frankenstein_mask_leather.json",
+      "sha256": "f95ec447319d0391bc2ad963df79b0662b96e20de8f02769a7a19e7789f19714",
+      "sha1": "93361a65c0715931868d7c944ba55a6bdddf5841",
+      "bytes": 273,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mermaid_body_leather.json",
+      "sha256": "a34b7f998e8a0e585a263459df525bd337242b3970adcfbb6546a942acea426f",
+      "sha1": "fe4a122dcfdb4b77efa3e2403f9b9e8d86d5ac42",
+      "bytes": 281,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mermaid_fins_leather.json",
+      "sha256": "47d813e5078505776fa76306f06c9651286c735e57097fb065ae62fd8ad72fa6",
+      "sha1": "64a09c8a19401b0a0c3b69adeaf1e2cc92fb1d57",
+      "bytes": 268,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mermaid_mask_leather.json",
+      "sha256": "390c5c9c4820b506f0adbaa539e9600aa08ae7453a46861c9ff4686d984c4bc3",
+      "sha1": "61c92417e1d09c8ce4220572cf71022a5ef088aa",
+      "bytes": 268,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mermaid_tail_leather.json",
+      "sha256": "cac3733855c77183a132a960c9235f309a283f412366dbf32bd2f4f65cfe2a81",
+      "sha1": "a514b9efbe084e5f7cc9c145ac5427c2daad35f2",
+      "bytes": 269,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__merman_body_leather.json",
+      "sha256": "7b065c26d2229246c97366cf45f38899e280b4c22fa8569adc6d1f33508d664c",
+      "sha1": "214462e4f7953c76dedded07504de439e241a030",
+      "bytes": 280,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__merman_fins_leather.json",
+      "sha256": "f397372dac7c3194948f45af1ec6d9afee82020c873d4ed5958746448bb3f275",
+      "sha1": "84eafbad765e819b6e15ac91fc4adb5a17023210",
+      "bytes": 267,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__merman_mask_leather.json",
+      "sha256": "27f43cb1fc40ea62f3185be3aef6b1bdca353d4a3d954c88c9289e216fa69591",
+      "sha1": "3fe20d96e5939b2583ad647f6a1905efcf24bfaf",
+      "bytes": 267,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__merman_tail_leather.json",
+      "sha256": "05e4e10654e2be630b3b281365424b671e714509ffe9e36ebf98adfd1e3c166b",
+      "sha1": "eab2b41bb4cfbd389fda37c482ea1eeace84afcd",
+      "bytes": 268,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mob_santa_hat.json",
+      "sha256": "b4f9a6d11c12682b89a5fe0b72de552e8ac28101541d32c07eb7db3520982284",
+      "sha1": "cec75332dc7b8f59b63664f0dcac886519805a9c",
+      "bytes": 261,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mummy_body_leather.json",
+      "sha256": "731c8b4b40b8c72ff90da3940d24dab1e5cdd0f8ff008e13e3d3ff41c2bff3b0",
+      "sha1": "82bc4d066e1b12ea499897f8d8f504ee6bdd89fd",
+      "bytes": 279,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mummy_feet_leather.json",
+      "sha256": "8ecb4a4535f0ff9c2251128268ef7319007954be034b36143a79e9681739626f",
+      "sha1": "3a33bb64bbe0c3166ecb897ab8531198d31b1c05",
+      "bytes": 266,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mummy_leggings_leather.json",
+      "sha256": "c91767ba0be90b892bde6ef8b13d1d30ccaffcaeaefbff16974c640d73f73269",
+      "sha1": "46075627718999a42079c6d2115fe1b9cf49ad02",
+      "bytes": 271,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__mummy_mask_leather.json",
+      "sha256": "97e76ef36204efb6c72b92eeda3e8f604431ccfc4cd39e7b4065240766333241",
+      "sha1": "629ac98cc4464e43ceb8437bfb54025e7d18d8f2",
+      "bytes": 266,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__pirate_body_leather.json",
+      "sha256": "37077c33176f1351271369afb74555ccca3309770d8aed4e2e3ee5bb60ce79e0",
+      "sha1": "a4c972f6b9257f2fe2d2ba6ee12d1e3241af0579",
+      "bytes": 280,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__pirate_mask_leather.json",
+      "sha256": "9aca79aa0f577c326b0eedcde59641a969890569c632a0e9a79dd8b124b513e9",
+      "sha1": "5a0686791c06b869ff2d1f02aa33c102e0ce9dc6",
+      "bytes": 267,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__pirate_pants_leather.json",
+      "sha256": "1016aad83ddd495f4f3857a7de4f5518ff44c6d563b5d7d00c37c698c122e04a",
+      "sha1": "b1c1dcca3abe12258b80e1da0825a12ed30c44a8",
+      "bytes": 269,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/maidensmerrymaking__pirate_plunderers_leather.json",
+      "sha256": "e72024a4c17b81672297b3c964119a170acda3ca2892ba442c9f82a727b4179e",
+      "sha1": "f0a67054ef04bd6f9c9a46d9ea54c219028be8c9",
+      "bytes": 273,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/minecraft__chainmail_boots.json",
+      "sha256": "7ef70de0afef59b68fbefb995e8df974affda3ef0f494fcdb658e6abd8b0c35a",
+      "sha1": "d2422c356ffbe2ca2db25136752f3da1ca182f58",
+      "bytes": 257,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/minecraft__chainmail_chestplate.json",
+      "sha256": "c2d3139f3e8f7359533b92ce70beab852871f9a4d34a93086e311ff8bb8ea1bc",
+      "sha1": "0300fa1b809d76493a79c884f212e6df2130513f",
+      "bytes": 275,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/minecraft__chainmail_helmet.json",
+      "sha256": "dbcdef86067bb3fcf75422ff853abcf4c4bc422be06d5ad0e9c762aea698a3ed",
+      "sha1": "b8da9b311468a64839fb016539dc5285cae824d6",
+      "bytes": 330,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/minecraft__chainmail_leggings.json",
+      "sha256": "aa46ed79473bbe5ee0ff7a0504640cb13c168a8713e7047ce6b0cd28b9807f17",
+      "sha1": "4e2564155b987b1b4f20fdb8832459d9f047d41d",
+      "bytes": 344,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/mob_grinding_utils__monocle.json",
+      "sha256": "815e2aa3458492833180c289e07f07b477275c651c0945f2c5e2a178341a790c",
+      "sha1": "c8c7a41cb31702cdf848472d6c3b4f7d28dbb7fe",
+      "bytes": 272,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/quark__forgotten_hat.json",
+      "sha256": "9de764bc504dc166951e960bd3d9d730ff4b034b04d87828b39bcfdc1221c4e6",
+      "sha1": "cc02964f350df1787de3c05be4c3129a0f63b1af",
+      "bytes": 248,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/reliquary__witch_hat.json",
+      "sha256": "86d7ad58cfa2229869c8b953c1f2f1e0a8aa2f35ddad1d1d7a6c45655dc3dc35",
+      "sha1": "888b5d825ceedd6a8051f3b9bd0a7d7e48e503da",
+      "bytes": 248,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/sgjourney__falcon_helmet.json",
+      "sha256": "2ad41f6c07a62e67c3e251b957d49ceafcfeb959307d31986da1ece7c717c5d1",
+      "sha1": "9933ca6b31447122f6e2fef8a2f0facfff36baa0",
+      "bytes": 341,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/sgjourney__jackal_helmet.json",
+      "sha256": "ac2ef4d8a322f98be257e0d667e3cff553cbc9c10df985e582aec42979ec9d48",
+      "sha1": "7a2623ac0a80d193f45963e743cba7f0029ecb89",
+      "bytes": 341,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/sgjourney__jaffa_boots.json",
+      "sha256": "051ffd5846d5aaf9d0e2358f22b9b19773388c027a33f38bb34c18261313060b",
+      "sha1": "c63ef3155f685e0e2b442214013f1e03b0e2df18",
+      "bytes": 257,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/sgjourney__jaffa_chestplate.json",
+      "sha256": "6dc63cb43114d45a629fc8b3829453546e24cd14dcbd6fc87bdaf853a061c8ac",
+      "sha1": "a5a37cb9008254c6086a6b0ec3bc61b952136774",
+      "bytes": 275,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/sgjourney__jaffa_helmet.json",
+      "sha256": "4dffb27b223a942468328bc2d8ab59dac6277520f6bd5ef4a687591082ca642b",
+      "sha1": "44b66c4f0122bffeec7c821875f5cbc4978f1e04",
+      "bytes": 340,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/sgjourney__jaffa_leggings.json",
+      "sha256": "2b1b6a1e7b837003fb122b81700ab9a3ad728297ab30be30e9eca057e0de1d9e",
+      "sha1": "2238f66425691b17d74b06365749dfd8ecceabe3",
+      "bytes": 354,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/sgjourney__personal_shield_emitter.json",
+      "sha256": "c63e5a3e7a890de23825e52bc4b823da8df49bd1ff39a930eb4af083b93b2d31",
+      "sha1": "85326edf10ed2555814589b0cd4bdba03cf444ab",
+      "bytes": 262,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/twilightdelight__helmet_crab_claw.json",
+      "sha256": "1ec22e85e6d436d6a921564fe9ff8b08051eaadccb0b59c2cb5bb77874003b3d",
+      "sha1": "b64bfc866ea7c86715a5b996589d03d05bddb9ee",
+      "bytes": 290,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/twilightforest__diamond_minotaur_axe.json",
+      "sha256": "b6efe96526a59bfa156fd8388fcc8d31ca4fa23ea040481e0745e42d33399d12",
+      "sha1": "83ee4656698f42be34f2de41f1472b904b7b5dc1",
+      "bytes": 263,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/twilightforest__ender_bow.json",
+      "sha256": "bf79e44f7e97a36d4018a5da737bc8ec8c5f8e1dc30e07d1bd4b11160850aad7",
+      "sha1": "50ce8c386e42c286625fb39248dbf9a8afa9ca99",
+      "bytes": 305,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/twilightforest__gold_minotaur_axe.json",
+      "sha256": "bc3dc129b285c37feae58e8992bb7ba5b4579de2ba14cdf5280def5c2cd85396",
+      "sha1": "51f1c943258ddc60adc67910a077035d164bcd6b",
+      "bytes": 336,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/twilightforest__phantom_chestplate.json",
+      "sha256": "dd3b75ef6a7103a5538addcc13aba27d54312673ce6adf0837230983f05f3f88",
+      "sha1": "e295853435e17519a0803d8e6f5f368d58f4b988",
+      "bytes": 290,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/twilightforest__seeker_bow.json",
+      "sha256": "09223b7570a5f3bc9fc541a604bff8f517f3b9f67b0861adca5856dce85b1c9c",
+      "sha1": "bd819e6dd53df0662331dbd8ccd0c4f0e04dab89",
+      "bytes": 306,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/twilightforest__triple_bow.json",
+      "sha256": "42324db0e23d7ae9c5d5b4fad28277ba5e543cc997f47ef35ec60cef3ac78a11",
+      "sha1": "179e57fe97a51a916c1f9aaa558a9a95a6d0fb09",
+      "bytes": 306,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/undergarden__ancient_chestplate.json",
+      "sha256": "525adce2a3fed8d1b2e61e5d09847afc65bb78a7f82b350960163ec94d1213ab",
+      "sha1": "1c6918cb9b59c6953993bc0bb120118d79b7d409",
+      "bytes": 281,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/undergarden__ancient_helmet.json",
+      "sha256": "dbc0c7aa969e56b1e0cb5719ed4a38868d6b77756d53d03e3317480cf8eed26a",
+      "sha1": "5b290178be54f867882a25df77f5e7a5806f18b8",
+      "bytes": 342,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/undergarden__ancient_leggings.json",
+      "sha256": "ff80b587c2d3bfcf5647fead922771b45b24ccf790be51aca552c2a5d9f4247b",
+      "sha1": "5df220cbe8c42681459b51d83118314ad2a3fd4f",
+      "bytes": 356,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/uncrafting/undergarden__cloggrum_battleaxe.json",
+      "sha256": "caf2e9c70cc36bac77fa3b62ef6340bdfa404e20629088cfcd9e2316e948a783",
+      "sha1": "1aa4f39e360116265194106124712f1e24d795c7",
+      "bytes": 346,
       "serverCopy": false
     },
     {
