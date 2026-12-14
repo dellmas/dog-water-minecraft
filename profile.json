@@ -1,12 +1,12 @@
 {
-  "version": "1.0.62",
+  "version": "1.0.63",
   "minecraft": "1.20.1",
   "forge": "47.4.0",
   "basePack": "ATM9",
   "basePackVersion": "1.1.1",
   "assetName": "Dog-Water-Minecraft.zip",
-  "bytes": 49551793,
-  "sha256": "a76c9a4534c77d76fcdbb6363d8905c6ef3c3fabe6150f6d1139e1986af3e88b",
+  "bytes": 49608530,
+  "sha256": "a7c8cd7cb90184f2192b1619d8d4f787284aece197337cdd8128818829551af7",
   "curseForgeManifestFiles": 368,
   "mods": 370,
   "graveSyncStatus": "Rhino callback crash corrected; installed client file requires client restart; in-game verification pending",
@@ -307,5 +307,24 @@
     "earthAdditionalLaunchDimension": true,
     "globalLaunchAnywhere": false,
     "existingRocketCacheRefreshed": true
+  },
+  "gearSalvage": {
+    "recipes": 143,
+    "chainmailHelmet": {
+      "ironIngots": 2,
+      "ironNuggets": 4
+    },
+    "chainmailChestplate": {
+      "ironIngots": 4
+    },
+    "chainmailLeggings": {
+      "ironIngots": 3,
+      "ironNuggets": 4
+    },
+    "chainmailBoots": {
+      "ironIngots": 2
+    },
+    "nativeWearLoss": true,
+    "craftingRecipesAdded": false
   }
 }
