@@ -1,6 +1,6 @@
 {
-  "version": "1.0.63",
-  "profileSha256": "a7c8cd7cb90184f2192b1619d8d4f787284aece197337cdd8128818829551af7",
+  "version": "1.0.64",
+  "profileSha256": "db8c113251b39bf8b5e5aa2f16faec8c9270e574b70ab6b2a01d8bd12bc46514",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "fa4df083ccc5c8c9814367cbf312382398ad2bda9596e8250dba86fbefeb453d",
-      "sha1": "cdf11c557f530ffc16bd99c8234f1bb819d215a5",
-      "bytes": 9413,
+      "sha256": "0d54807168f14633d5096f4fc5edea078157293b8fb25840bf21b25c8fb9bdf5",
+      "sha1": "ab8502b021719f26548d64a2e62badaf066e7cc6",
+      "bytes": 9379,
       "serverCopy": false
     },
     {
@@ -1586,9 +1586,9 @@
     },
     {
       "file": "defaultconfigs/computercraft-server.toml",
-      "sha256": "6de497f03689439f3b1195098c8955978b0a486fde3608b9a7d3825131c70f94",
-      "sha1": "6c09a628779b05b487ac26e6676e1dc7f92e7ad8",
-      "bytes": 7473,
+      "sha256": "b640112c69ca7ee266d0f500d21777e3ede0b19df416889710270a553bd97102",
+      "sha1": "b896887139990db4967a5bc0ef67d86cfc91789b",
+      "bytes": 7472,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "90021cf9ac9c88bf94bc32466e287c19d5b2706253dae016ab18e1a786e12a72",
-      "sha1": "d49383444895543cb705d216626dfd6040606198",
+      "sha256": "ca833a8421cb379ac77c58950496b717fe4601b40582752c33707ab4e8521f98",
+      "sha1": "2d9c378e0c225a0b0b9e906e9e27e6e3265cfa0d",
       "bytes": 179,
       "serverCopy": false
     },
