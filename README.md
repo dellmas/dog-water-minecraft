@@ -40,9 +40,9 @@ The profile uses Minecraft **1.20.1**, Forge **47.4.0**, and ATM9 **1.1.1**, wit
 
 
 
-## Current profile 1.0.63
+## Current profile 1.0.64
 
-Adds reduced-material uncrafting for chainmail and other recipe-less armor and weapons, with normal wear losses.
+Enables CC: Tweaked HTTP downloads for computers, including wget and pastebin.
 
 Tom's Simple Storage replaces Refined Storage and its ten add-ons.
 
