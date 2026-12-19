@@ -1,12 +1,12 @@
 {
-  "version": "1.0.63",
+  "version": "1.0.64",
   "minecraft": "1.20.1",
   "forge": "47.4.0",
   "basePack": "ATM9",
   "basePackVersion": "1.1.1",
   "assetName": "Dog-Water-Minecraft.zip",
-  "bytes": 49608530,
-  "sha256": "a7c8cd7cb90184f2192b1619d8d4f787284aece197337cdd8128818829551af7",
+  "bytes": 49608501,
+  "sha256": "db8c113251b39bf8b5e5aa2f16faec8c9270e574b70ab6b2a01d8bd12bc46514",
   "curseForgeManifestFiles": 368,
   "mods": 370,
   "graveSyncStatus": "Rhino callback crash corrected; installed client file requires client restart; in-game verification pending",
@@ -326,5 +326,10 @@
     },
     "nativeWearLoss": true,
     "craftingRecipesAdded": false
+  },
+  "computerHttp": {
+    "enabled": true,
+    "websocketEnabled": false,
+    "privateAddressesBlocked": true
   }
 }
