@@ -1,6 +1,6 @@
 {
-  "version": "1.0.64",
-  "profileSha256": "db8c113251b39bf8b5e5aa2f16faec8c9270e574b70ab6b2a01d8bd12bc46514",
+  "version": "1.0.65",
+  "profileSha256": "f5aeda89433688526708dc071250e1dd522018db3c52319e70f8f06988243169",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "0d54807168f14633d5096f4fc5edea078157293b8fb25840bf21b25c8fb9bdf5",
-      "sha1": "ab8502b021719f26548d64a2e62badaf066e7cc6",
-      "bytes": 9379,
+      "sha256": "f7d48115e4a1ade633fda94f1fdfaeeaff909041cc5d8d35ad42e9e86409b9e0",
+      "sha1": "7d2e853816f111c708ff5d493b66cd414062e04c",
+      "bytes": 9408,
       "serverCopy": false
     },
     {
@@ -116,9 +116,9 @@
     },
     {
       "file": "config/almostunified/unify.json",
-      "sha256": "5485932e5668cf1225b54aa1a35aee472e7f62ef1f280ff96730257d2ecd0cdb",
-      "sha1": "3d52f0808ad029c1595be89bcbe661f2ecd8877d",
-      "bytes": 3039,
+      "sha256": "e4134d1c1fcbdc71c2fda44003d6baec958587f4d3be936bafd1f5a9d9ba22f7",
+      "sha1": "74ec806eea9964c2bba474519314a043776aac00",
+      "bytes": 11277,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "ca833a8421cb379ac77c58950496b717fe4601b40582752c33707ab4e8521f98",
-      "sha1": "2d9c378e0c225a0b0b9e906e9e27e6e3265cfa0d",
+      "sha256": "a24c88e7bbb26bc3ad0f552230499ad81f0bf455943dd54c479689c1a2f9dbdd",
+      "sha1": "3fa934d5df796afa2cbbb54699c3e333c72605bb",
       "bytes": 179,
       "serverCopy": false
     },
