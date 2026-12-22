@@ -40,9 +40,9 @@ The profile uses Minecraft **1.20.1**, Forge **47.4.0**, and ATM9 **1.1.1**, wit
 
 
 
-## Current profile 1.0.64
+## Current profile 1.0.65
 
-Enables CC: Tweaked HTTP downloads for computers, including wget and pastebin.
+Expands cross-mod material compatibility for ores, ingots, storage blocks and ore-processing intermediates.
 
 Tom's Simple Storage replaces Refined Storage and its ten add-ons.
 
