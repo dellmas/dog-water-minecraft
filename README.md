@@ -40,7 +40,7 @@ The profile uses Minecraft **1.20.1**, Forge **47.4.0**, and ATM9 **1.1.1**, wit
 
 
 
-## Current profile 1.0.65
+## Current profile 1.0.66
 
 Expands cross-mod material compatibility for ores, ingots, storage blocks and ore-processing intermediates.
 
@@ -228,3 +228,5 @@ Twilight Forest portal creation is enabled outside the Overworld, including the 
 Profile 1.0.35 updates Jade to 11.13.3 and Jade Addons to 5.5.1.
 
 Profile 1.0.36 adds Butchercraft and Extra Delight with Forge compatibility fixes and a Farmer's Delight world migration.
+
+Fixes the Ender's Delight Endstone Stove crash with Farmer's Delight 1.3.4.
