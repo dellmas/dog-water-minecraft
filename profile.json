@@ -1,12 +1,12 @@
 {
-  "version": "1.0.65",
+  "version": "1.0.66",
   "minecraft": "1.20.1",
   "forge": "47.4.0",
   "basePack": "ATM9",
   "basePackVersion": "1.1.1",
   "assetName": "Dog-Water-Minecraft.zip",
-  "bytes": 49609534,
-  "sha256": "f5aeda89433688526708dc071250e1dd522018db3c52319e70f8f06988243169",
+  "bytes": 49323344,
+  "sha256": "d28c71a58640be843bf9066fb4b170b5c5d999c45c9050cc87cc2d55c2ba2e42",
   "curseForgeManifestFiles": 368,
   "mods": 370,
   "graveSyncStatus": "Rhino callback crash corrected; installed client file requires client restart; in-game verification pending",
@@ -135,8 +135,8 @@
   "automaticUpdates": {
     "mod": "AutoModpack",
     "version": "4.0.7",
-    "managedFiles": 2435,
-    "managedMods": 376,
+    "managedFiles": 2569,
+    "managedMods": 370,
     "sourceOfTruth": "published GitHub release",
     "transport": "server-hosted hash-verified mirror on TCP25566",
     "automaticOnLaunch": true,
@@ -189,7 +189,9 @@
     "ingredientChecksPassed": 8,
     "foodRecipeChecksPassed": 8,
     "spiceOfLifeEligibleFoods": 279,
-    "inGamePlaythroughVerified": false
+    "inGamePlaythroughVerified": false,
+    "endersDelight": "1.1.4",
+    "endstoneStoveRegression": "isolated full server: covered empty/occupied, uncovered cooking, 1500 ticks, save/stop"
   },
   "simpleBoats": {
     "version": "0.4.9-beta.1",
