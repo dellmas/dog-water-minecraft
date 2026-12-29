@@ -1,6 +1,6 @@
 {
-  "version": "1.0.66",
-  "profileSha256": "d28c71a58640be843bf9066fb4b170b5c5d999c45c9050cc87cc2d55c2ba2e42",
+  "version": "1.0.67",
+  "profileSha256": "6748570f9cad4fa302b5bca658d7b239ea0f4098dd36e503572eaba997bf3de8",
   "repository": "https://github.com/dellmas/dog-water-minecraft",
   "personalFilesExcluded": [
     "automodpack/automodpack-client.json",
@@ -32,9 +32,9 @@
     },
     {
       "file": "DOG-WATER-START-HERE.txt",
-      "sha256": "f802d9519c837f14dfd244b74d44f40ae566bab98df94558d1d854453d73d8d0",
-      "sha1": "4cf11399012db2a729409bb882c2d668f225c367",
-      "bytes": 9485,
+      "sha256": "35139f6edf64e3cc6b3057f0540a19b860bea19cea0c2a0fb15c2d8e88d68241",
+      "sha1": "0da19be33001b6517609bb2db19e1ffacb924681",
+      "bytes": 9561,
       "serverCopy": false
     },
     {
@@ -1719,8 +1719,8 @@
     },
     {
       "file": "dwd-profile-release.json",
-      "sha256": "7f3d95fcc5542fe915b1176f94eabfbaefea9efa69f4ba62ce4472f2fba90c91",
-      "sha1": "40e53d85a88a95d2487e2f3fc21ccf976a5a93c8",
+      "sha256": "08604cdcb8ee50aa030a7de94547a64f618dc14d8e5396f065ec6f3b5641c9a5",
+      "sha1": "a5f960ed270a4467d49e88a80214220320fdb87a",
       "bytes": 179,
       "serverCopy": false
     },
@@ -3248,6 +3248,13 @@
       "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "sha1": "bf21a9e8fbc5a3846fb05b4fa0859e0917b2202f",
       "bytes": 2,
+      "serverCopy": false
+    },
+    {
+      "file": "kubejs/data/dwd/recipes/crushing/lithium_dust.json",
+      "sha256": "862decc759d07a26e2e6f559d545a813733a05dfb3c1736af2a6192309d6d2c3",
+      "sha1": "bd0f964db6752423656cd5a3dd89f16858531268",
+      "bytes": 197,
       "serverCopy": false
     },
     {
