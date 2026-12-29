@@ -1,12 +1,12 @@
 {
-  "version": "1.0.66",
+  "version": "1.0.67",
   "minecraft": "1.20.1",
   "forge": "47.4.0",
   "basePack": "ATM9",
   "basePackVersion": "1.1.1",
   "assetName": "Dog-Water-Minecraft.zip",
-  "bytes": 49323344,
-  "sha256": "d28c71a58640be843bf9066fb4b170b5c5d999c45c9050cc87cc2d55c2ba2e42",
+  "bytes": 49323733,
+  "sha256": "6748570f9cad4fa302b5bca658d7b239ea0f4098dd36e503572eaba997bf3de8",
   "curseForgeManifestFiles": 368,
   "mods": 370,
   "graveSyncStatus": "Rhino callback crash corrected; installed client file requires client restart; in-game verification pending",
@@ -135,7 +135,7 @@
   "automaticUpdates": {
     "mod": "AutoModpack",
     "version": "4.0.7",
-    "managedFiles": 2569,
+    "managedFiles": 2570,
     "managedMods": 370,
     "sourceOfTruth": "published GitHub release",
     "transport": "server-hosted hash-verified mirror on TCP25566",
@@ -339,5 +339,16 @@
     "nineUnitBlockBridges": 30,
     "additionalMaterials": 8,
     "oreProcessingRecipesVerified": 20
+  },
+  "lithiumCrushing": {
+    "recipe": "dwd:crushing/lithium_dust",
+    "inputTag": "forge:ingots/lithium",
+    "inputCount": 1,
+    "output": "mekanism:dust_lithium",
+    "outputCount": 1,
+    "nativeIsolatedChecks": 14,
+    "nativeLiveChecks": 13,
+    "crusherCacheVerified": true,
+    "restartRequired": false
   }
 }
